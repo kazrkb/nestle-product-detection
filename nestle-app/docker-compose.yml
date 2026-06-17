@@ -1,0 +1,14 @@
+services:
+  nestle:
+    build: .
+    image: kazrkb/nestle-app:latest
+    container_name: nestle-app
+    ports:
+      - "8501:8501"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 15s
+      timeout: 10s
+      retries: 5
+      start_period: 30s

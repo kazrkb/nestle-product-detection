@@ -1,0 +1,14 @@
+class_id,class_name,AUROC
+0,magi_noodles,0.8964
+1,mr_noodles,0.8988
+2,chopstick_noodles,0.9061
+3,nido_milk_packet,0.3250
+4,dano_milk_packet,0.9010
+5,diploma_milk_packet,0.8231
+6,marks_milk_packet,0.7645
+7,nescafe_coffee_single,0.8733
+8,ama_coffee_single,0.8752
+9,diploma_milk_box,0.7657
+10,nido_milk_box,0.8882
+11,dano_milk_box,0.0000
+12,marks_milk_box,N/A

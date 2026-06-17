@@ -1,0 +1,14 @@
+class_id,class_name,PR_AUC
+0,magi_noodles,0.7252
+1,mr_noodles,0.8115
+2,chopstick_noodles,0.8148
+3,nido_milk_packet,0.1014
+4,dano_milk_packet,0.8055
+5,diploma_milk_packet,0.7132
+6,marks_milk_packet,0.3630
+7,nescafe_coffee_single,0.7039
+8,ama_coffee_single,0.7323
+9,diploma_milk_box,0.7406
+10,nido_milk_box,0.8039
+11,dano_milk_box,0.0056
+12,marks_milk_box,N/A
